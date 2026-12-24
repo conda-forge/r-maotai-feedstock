@@ -3,7 +3,7 @@
 
 package:
   name: r-maotai
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6a753713629ea76cd198b0114bbf37255726d78bb6914e8f6785752c5a28f59c
 
 build:
-  number: 1
+  number: 2
   missing_dso_whitelist:
     - '*/R.dll'        # [win]
     - '*/Rlapack.dll'  # [win]
